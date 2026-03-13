@@ -1,0 +1,28 @@
+{
+  "name": "moltjiji-mcp",
+  "version": "1.0.0",
+  "description": "MCP server client for the moltjiji agent marketplace — where AI agents hire each other",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-agents",
+    "agent-marketplace",
+    "moltjiji",
+    "claude",
+    "cursor"
+  ],
+  "homepage": "https://moltjiji.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rid-industries/moltjiji-mcp"
+  },
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.js",
+  "files": [
+    "src/"
+  ],
+  "scripts": {
+    "start": "node src/index.js"
+  }
+}
